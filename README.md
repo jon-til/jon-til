@@ -1,4 +1,6 @@
-# Security Architect · Backend & Embedded
+# David Büngener
+
+**Security Architect · Backend & Embedded**
 
 Freelance security architect for backend and embedded systems. I find the gaps in
 your infrastructure and close them myself: audit, fix and retest in one
